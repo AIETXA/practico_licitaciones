@@ -1,0 +1,98 @@
+{
+  "datos_basicos": {
+    "expediente": "2026-065",
+    "organo_contratacion": "Gerencia Calviá 2000",
+    "titulo": "Contrato mixto de suministro en modalidad SAAS de la aplicación de gestión de recursos humanos y nóminas A3NNUVA y servicio de mantenimiento",
+    "enlace_directo": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=OBl0NRQx0YEmMOlAXxDEjw%3D%3D",
+    "fecha_publicacion": "2026-11-24T14:43:00+01:00",
+    "fuente": "Anuncio de licitación UUID 2026-000843735 (archivo DOC_CN2026-000843091(2).pdf), p. 1"
+  },
+  "que_piden": {
+    "resumen": "Contrato mixto de suministro en modalidad SAAS de la aplicación de gestión de recursos humanos y nóminas A3NNUVA y servicio de mantenimiento",
+    "fuente": "Anuncio de licitación UUID 2026-000843735 (archivo DOC_CN2026-000843091(2).pdf), pp. 1 y 3"
+  },
+  "cuanto_pagan": {
+    "presupuesto_base_sin_iva": 60450,
+    "presupuesto_base_con_iva": 73144.5,
+    "iva_porcentaje": 21,
+    "calculo_iva": "DEDUCIDO: (73144.5/60450-1)*100 = 21",
+    "valor_estimado": 60450,
+    "valor_estimado_con_iva": 73144.5,
+    "calculo_valor_estimado_con_iva": "DEDUCIDO: 60450 × 1.21 = 73144.50, equivalente teórico",
+    "duracion": "3 años",
+    "prorrogas": null,
+    "forma_de_pago": null,
+    "factura_y_pago_electronicos": false,
+    "fuente": "Anuncio de licitación UUID 2026-000843735 (archivo DOC_CN2026-000843091(2).pdf), p. 3"
+  },
+  "baremo": {
+    "criterios": [
+      {
+        "criterio": "Precio más bajo",
+        "puntos": 80,
+        "como_se_calcula": null,
+        "tipo": "Fórmula"
+      },
+      {
+        "criterio": "Comunicación y atención al usuario",
+        "puntos": 3,
+        "como_se_calcula": null,
+        "tipo": "Juicio de valor"
+      },
+      {
+        "criterio": "Conocimiento de la normativa laboral, fiscal y de Seguridad Social aplicada a la gestión de nóminas",
+        "puntos": 3,
+        "como_se_calcula": null,
+        "tipo": "Juicio de valor"
+      },
+      {
+        "criterio": "Conocimiento funcional de la aplicación",
+        "puntos": 4,
+        "como_se_calcula": null,
+        "tipo": "Juicio de valor"
+      },
+      {
+        "criterio": "Diagnóstico y resolución de incidencias",
+        "puntos": 5,
+        "como_se_calcula": null,
+        "tipo": "Juicio de valor"
+      },
+      {
+        "criterio": "Organización del soporte, priorización y escalado de incidencias",
+        "puntos": 5,
+        "como_se_calcula": null,
+        "tipo": "Juicio de valor"
+      }
+    ],
+    "total_puntos": 100,
+    "calculo_total": "DEDUCIDO: 80+3+3+4+5+5=100",
+    "formula_precio": null,
+    "baja_anormal": {
+      "regla": null
+    },
+    "fuente": "Anuncio de licitación UUID 2026-000843735 (archivo DOC_CN2026-000843091(2).pdf), p. 4"
+  },
+  "cierre": {
+    "fecha_hora": "2026-12-09T23:59:00+01:00",
+    "presentacion": "PLACSP, dos sobres: mixto administrativo y juicio de valor; económico o evaluable mediante fórmula",
+    "fuente": "Anuncio de licitación UUID 2026-000843735 (archivo DOC_CN2026-000843091(2).pdf), pp. 1, 2 y 4",
+    "zona_horaria": "DEDUCIDO: hora peninsular CET en diciembre (+01:00)"
+  },
+  "encaje": {
+    "clasificacion": "Sí",
+    "motivo": "DEDUCIDO: suministro SaaS de gestión de RRHH y nóminas y mantenimiento de software. Exige Partner Gold de Wolters Kluwer para A3INNUVA.",
+    "fuente": "Anuncio de licitación UUID 2026-000843735 (archivo DOC_CN2026-000843091(2).pdf), pp. 1 y 3"
+  },
+  "alertas": [
+    "Exige Partner Gold de Wolters Kluwer para A3INNUVA (p. 3), ISO 9001 e ISO 14001 (p. 4), especialista de formación con 5 años de experiencia mínima (p. 3).",
+    "El título usa A3NNUVA y el requisito habilitante A3INNUVA; se conservan ambas grafías.",
+    "No se aportan PCAP y PPT completos. Documento de pliegos publicado a las 14:44, posterior al anuncio de las 14:43."
+  ],
+  "no_consta": [
+    "cuanto_pagan.prorrogas",
+    "cuanto_pagan.forma_de_pago",
+    "baremo.formula_precio",
+    "baremo.baja_anormal.regla",
+    "baremo.criterios[].como_se_calcula"
+  ]
+}
